@@ -80,9 +80,9 @@ publishing {
         register<MavenPublication>("release") {
             afterEvaluate {
                 from(components["release"])
-                groupId = "com.forkmpteam"
-                artifactId = "iosheart"
-                version = "1.0"
+                groupId = "com.github.MkAndDevelop"
+                artifactId = "iosheart-library"
+                version = "1.0.1"
             }
         }
     }
